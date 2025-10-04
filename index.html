@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>1週間の献立プランナー</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>1週間の献立プランナー</h1>
+    <p>家族の人数と予算を入力して、栄養バランスの良い献立と買い物リストを自動生成します。</p>
+    <form id="planner-form">
+      <div class="form-group">
+        <label for="family-size">家族人数</label>
+        <input type="number" id="family-size" min="1" value="1" required>
+      </div>
+      <div class="form-group">
+        <label for="budget">予算 (円)</label>
+        <input type="number" id="budget" min="0" value="3000" required>
+      </div>
+      <button type="submit">献立を生成</button>
+    </form>
+    <div id="plan-output"></div>
+  </div>
+  <script src="recipes.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
